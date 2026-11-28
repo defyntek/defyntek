@@ -95,7 +95,7 @@ Designed, deployed, and configured a virtualized Security Operations Center (SOC
 
 I welcome opportunities to connect with cybersecurity professionals, exchange knowledge, and collaborate on defensive security projects.
 
-- [LinkedIn](www.linkedin.com/in/teklai-dozier-a72190210)
+- [LinkedIn](https://www.linkedin.com/in/teklai-dozier-a72190210)
 - [GitHub](https://github.com/defyntek)
 
 ---
