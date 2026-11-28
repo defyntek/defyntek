@@ -62,7 +62,7 @@ Bachelor of Science in Cybersecurity and Information Assurance
 
 ### SOC Home Lab
 
-**Status:** Infrastructure Deployed | Documentation in Progress
+**Status:** Infrastructure Deployed | Documentation Completed | Security Investigations Planned
 
 Designed, deployed, and configured a virtualized Security Operations Center (SOC) home lab to develop practical experience in defensive cybersecurity.
 
