@@ -66,6 +66,8 @@ Bachelor of Science in Cybersecurity and Information Assurance
 
 Designed, deployed, and configured a virtualized Security Operations Center (SOC) home lab to develop practical experience in defensive cybersecurity.
 
+**Project Repository:** [DEFYNTEK | SOC Home Lab](https://github.com/defyntek/soc-home-lab)
+
 **Core Technologies:**
 - Wazuh SIEM
 - Microsoft Sysmon
